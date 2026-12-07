@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Client Dashboard in 15 Minutes ($17) — SlickFast</title>
+<meta name="description" content="Send your client a live dashboard in 15 minutes—without learning dashboard software, paying per client every month, or writing a single formula. Includes 5 starters, guide, and 30 days of SlickFast Pro.">
+<link rel="canonical" href="https://slickfast.com/client-dashboards/">
+<link rel="preload" href="https://api.slickfast.com/live/bd628080e86ed0861057fa6a8155907a.png" as="image" fetchpriority="high">
+<meta property="og:title" content="Send your client a live dashboard in 15 minutes ($17)">
+<meta property="og:description" content="For freelance marketers and small agencies who are done with spreadsheet reports. Guide, 5 starters, and 30 days of SlickFast Pro.">
+<meta property="og:url" content="https://slickfast.com/client-dashboards/">
+<meta property="og:image" content="https://api.slickfast.com/live/bd628080e86ed0861057fa6a8155907a.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Send your client a live dashboard in 15 minutes ($17)">
+<meta name="twitter:description" content="Guide, 5 starter dashboards, copy-paste prompts, and 30 days of SlickFast Pro.">
+<meta name="twitter:image" content="https://api.slickfast.com/live/bd628080e86ed0861057fa6a8155907a.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b1020;
+    --ink-75:rgba(11,16,32,.75);
+    --ink-70:rgba(11,16,32,.70);
+    --ink-10:rgba(11,16,32,.10);
+    --accent:#0f766e;
+    --accent-ink:#ffffff;
+    --surface:#ffffff;
+    --surface-alt:#f2f5f9;
+    --highlight:#5eead4;
+    --highlight-ink:#0b1020;
+    --font-display:'Space Grotesk',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --font-body:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--surface);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2{font-family:var(--font-display);font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--ink)}
+  section{width:100%;padding:64px 24px}
+  .alt{background:var(--surface-alt)}
+  .dark{background:var(--ink);color:var(--surface)}
+  .dark h2{color:var(--surface)}
+  .dark p{color:rgba(255,255,255,.8)}
+  .wrap{max-width:1120px;margin:0 auto}
+  .narrow{max-width:680px;margin:0 auto}
+  .mid{max-width:920px;margin:0 auto}
+  .center{text-align:center}
+
+  .kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:block}
+  h1{font-size:clamp(34px,5vw,52px);margin-bottom:16px}
+  h2{font-size:clamp(28px,4vw,40px);margin-bottom:16px}
+  .lead{font-size:18px;color:var(--ink-70);margin-bottom:24px}
+  .copy{font-size:17.5px;color:var(--ink-75);margin-bottom:14px}
+  .copy:last-child{margin-bottom:0}
+
+  .btn{display:inline-block;padding:16px 32px;border-radius:999px;font-weight:600;font-size:16px;background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px rgba(11,16,32,.08);transition:opacity .15s}
+  .btn:hover{opacity:.9;text-decoration:none}
+  .btn-hi{background:var(--highlight);color:var(--highlight-ink)}
+
+  .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:32px}}
+  .hero-img{width:100%;height:auto;display:block;border-radius:24px;box-shadow:0 14px 40px rgba(11,16,32,.12)}
+
+  .steps{list-style:none;display:flex;flex-direction:column;gap:24px;margin-top:36px}
+  .steps li{display:flex;gap:16px;align-items:flex-start}
+  .num{flex-shrink:0;width:34px;height:34px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+  .steps h3{font-size:18px;font-weight:700;margin-bottom:4px}
+  .steps p{color:var(--ink-70);font-size:16px}
+
+  .cards{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:36px}
+  .cards li{width:calc((100% - 40px)/3);min-width:250px;background:var(--surface);border:1px solid var(--ink-10);border-radius:24px;padding:24px;box-shadow:0 6px 24px rgba(11,16,32,.05);display:flex;flex-direction:column;gap:8px}
+  @media (max-width:860px){.cards li{width:calc((100% - 20px)/2)}}
+  @media (max-width:580px){.cards li{width:100%}}
+  .cards .icon{font-size:22px}
+  .cards h3{font-size:17.5px;font-weight:700}
+  .cards p{font-size:14.5px;color:var(--ink-70)}
+
+  .ctabox{border:2px solid var(--ink);background:var(--surface-alt);border-radius:28px;padding:42px 28px;text-align:center;box-shadow:0 8px 24px rgba(11,16,32,.05)}
+  .ctabox p{font-size:18px;color:var(--ink-70);margin-bottom:22px}
+
+  .proof-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:20px;align-items:start;margin-bottom:20px}
+  @media (max-width:780px){.proof-grid{grid-template-columns:1fr}}
+  .pcard{background:var(--surface);border-radius:16px;padding:16px;box-shadow:0 6px 24px rgba(11,16,32,.08)}
+  .pcard figcaption{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:10px}
+  .pcard img{width:100%;height:auto;display:block;border-radius:10px}
+  .pcard img.phone{max-width:300px;margin:0 auto}
+  .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;margin-right:6px}
+  .tag.bad{background:#fde2e1;color:#8a1c17}
+  .tag.good{background:var(--accent);color:var(--accent-ink)}
+  .sheet{font-family:Arial,sans-serif;font-size:12px;overflow-x:auto;border:1px solid #d0d0d0;background:#fff}
+  .sheet .file{background:#f1f3f4;color:#444;padding:6px 8px;border-bottom:1px solid #c7c7c7;white-space:nowrap}
+  .sheet table{border-collapse:collapse;width:100%}
+  .sheet td,.sheet th{border:1px solid #e2e2e2;padding:4px 6px;white-space:nowrap;color:#222}
+  .sheet th,.sheet .rh{background:#f8f9fa;color:#666;font-weight:normal;text-align:center}
+  .sheet .n{text-align:right}
+  .proof-note{text-align:center;font-size:14px;color:var(--ink-70);margin-top:8px}
+
+  .guarantee{border:2px dashed rgba(15,118,110,.4);background:var(--surface);border-radius:24px;padding:36px 28px;text-align:center}
+  .guarantee h2{font-size:clamp(24px,3.5vw,32px)}
+
+  .faq{display:flex;flex-direction:column;gap:12px;margin-top:32px}
+  .faq details{border:1px solid var(--ink-10);background:var(--surface);border-radius:20px;padding:0 22px}
+  .faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;font-weight:600;font-size:16px;color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .plus{font-size:22px;line-height:1;color:var(--accent);transition:transform .15s}
+  .faq details[open] summary .plus{transform:rotate(45deg)}
+  .faq p{padding-bottom:18px;font-size:15.5px;color:var(--ink-70)}
+
+  footer{padding:36px 24px 52px;text-align:center;font-size:14px;color:var(--ink-70);border-top:1px solid var(--ink-10)}
+  footer .links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<!-- Checkout URL note: swap href below to your Polar / Stripe checkout link whenever ready -->
+<section style="padding-top:56px;padding-bottom:64px">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">For freelance marketers and small agencies who are done with spreadsheet reports</span>
+      <h1>Send your client a live dashboard in 15 minutes</h1>
+      <p class="lead">...without learning dashboard software, paying per client every month, or writing a single formula.</p>
+      <a class="btn" href="https://salesfunnelbot.com/p/slickfast/live-client-dashboard-in-15-minutes-17/checkout">Send me the kit ($17)</a>
+    </div>
+    <img class="hero-img" src="https://api.slickfast.com/live/bd628080e86ed0861057fa6a8155907a.png" alt="Example client dashboard for a dental clinic's ads, with bookings, cost per booking and a monthly goal ring (sample data)" fetchpriority="high">
+  </div>
+</section>
+
+<section>
+  <div class="narrow">
+    <h2>Sound familiar?</h2>
+    <p class="copy">😩 Tired of losing Monday morning to client reports?</p>
+    <p class="copy">📉 Still sending spreadsheet screenshots and getting "so what are we paying you for?"</p>
+    <p class="copy">💸 Wish you could look like a big agency without paying around $20 per client, every month, for reporting software?</p>
+  </div>
+</section>
+
+<section>
+  <div class="narrow">
+    <h2>It's not you. It's the spreadsheet you were handed.</h2>
+    <p class="copy">Spreadsheets are built for you to work in, not for clients to read. Dashboard tools fix that, but they charge per client and take days to learn.</p>
+    <p class="copy">You need something in between: your numbers, looking like a pro made them, in minutes.</p>
+  </div>
+</section>
+
+<section>
+  <div class="narrow">
+    <h2 class="center">Here's how it works</h2>
+    <ul class="steps">
+      <li>
+        <span class="num" aria-hidden="true">1</span>
+        <div>
+          <h3>Connect</h3>
+          <p>Add SlickFast to Claude in two minutes. It works on any Claude plan, including free.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">2</span>
+        <div>
+          <h3>Describe</h3>
+          <p>Tell Claude what your client cares about, or start from a starter dashboard. Want it different? Just ask: "use their brand colours", "add the monthly goal".</p>
+        </div>
+      </li>
+      <li>
+        <span class="num" aria-hidden="true">3</span>
+        <div>
+          <h3>Send</h3>
+          <p>Your client gets one link that works on their phone or laptop. Next week, paste in the new numbers. Same link, fresh dashboard, about 2 minutes. So simple, right? I did the hard part. You just follow the steps.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="mid">
+    <h2 class="center">What's inside</h2>
+    <ul class="cards">
+      <li>
+        <span class="icon">✅</span>
+        <h3>The 15-Minute Dashboard Guide (PDF)</h3>
+        <p>So you can go from zero to a sent link without guessing. A screenshot for every click.</p>
+      </li>
+      <li>
+        <span class="icon">✅</span>
+        <h3>5 starter dashboards</h3>
+        <p>Ad report, leads, sales, website traffic and project status, so your first one is half built.</p>
+      </li>
+      <li>
+        <span class="icon">✅</span>
+        <h3>Copy-paste prompts</h3>
+        <p>So you can change anything by asking, not by dragging boxes around.</p>
+      </li>
+      <li>
+        <span class="icon">✅</span>
+        <h3>30 days of SlickFast Pro</h3>
+        <p>So you can send up to 25 client dashboards with no SlickFast mark on them.</p>
+      </li>
+      <li>
+        <span class="icon">✅</span>
+        <h3>The phone version</h3>
+        <p>So your client can check their numbers between meetings.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="mid ctabox">
+    <h2>Your first client dashboard, today</h2>
+    <p>Guide, 5 starters and a month of SlickFast Pro.</p>
+    <a class="btn" href="https://salesfunnelbot.com/p/slickfast/live-client-dashboard-in-15-minutes-17/checkout">Show me how ($17)</a>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 class="center">Here's exactly what your client gets</h2>
+    <p class="lead center">Same numbers. One is a spreadsheet. One is a link your client actually opens.</p>
+    <div class="proof-grid">
+      <figure class="pcard">
+        <figcaption><span class="tag bad">Before</span> The spreadsheet they skim</figcaption>
+        <div class="sheet">
+          <div class="file">Northside Dental - Weekly Ads Report (FINAL v3).xlsx</div>
+          <table>
+            <tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
+            <tr><td class="rh">1</td><td>Week</td><td>Bookings</td><td>Spend</td><td>CPB</td><td>ROAS</td></tr>
+            <tr><td class="rh">2</td><td>10/27/2026</td><td class="n">40</td><td class="n">1380</td><td class="n">34.5</td><td class="n">4.8</td></tr>
+            <tr><td class="rh">3</td><td>11/3/2026</td><td class="n">47</td><td class="n">1450</td><td class="n">30.851064</td><td class="n">5.6</td></tr>
+            <tr><td class="rh">4</td><td>11/10/2026</td><td class="n">54</td><td class="n">1437</td><td class="n">26.611111</td><td class="n">5.9</td></tr>
+            <tr><td class="rh">5</td><td>11/17/2026</td><td class="n">64</td><td class="n">1498</td><td class="n">23.40625</td><td class="n">6.8</td></tr>
+            <tr><td class="rh">6</td><td>Invisalign</td><td class="n">24</td><td></td><td>goal</td><td class="n">0.848</td></tr>
+          </table>
+        </div>
+      </figure>
+      <figure class="pcard">
+        <figcaption><span class="tag good">After</span> The same numbers, as a live link</figcaption>
+        <img src="https://api.slickfast.com/live/bd628080e86ed0861057fa6a8155907a.png" alt="The same numbers as a SlickFast client dashboard (sample data)" loading="lazy">
+      </figure>
+    </div>
+    <div class="proof-grid">
+      <figure class="pcard">
+        <figcaption><span class="tag good">On their phone</span> Same link, phone-shaped</figcaption>
+        <img class="phone" src="https://api.slickfast.com/live/2eb9ca4589440bd04acc9ecc269bb0bb.png" alt="The dental dashboard in phone shape (sample data)" loading="lazy">
+      </figure>
+      <figure class="pcard">
+        <figcaption><span class="tag good">Any business</span> An online store's week</figcaption>
+        <img src="https://api.slickfast.com/live/8b5714bfbb8e71f81bf1aba432b8b76f.png" alt="Weekly sales dashboard for an online store (sample data)" loading="lazy">
+      </figure>
+    </div>
+    <p class="proof-note">Example dashboards with sample data. These are real live links: <a href="https://api.slickfast.com/live/bd628080e86ed0861057fa6a8155907a.png">open the live example</a>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="narrow">
+    <h2>Hey, I'm Alex</h2>
+    <p class="copy">I've built over 300 client dashboards for agencies, consultants and online stores over the last eight years. And no, they haven't all worked: plenty were so packed with charts that clients never opened them twice. What that taught me is that clients don't want more data, they want to see in ten seconds whether things are working. That's exactly why I made Live Client Dashboard in 15 Minutes.</p>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="mid center">
+    <h2>Reporting tools charge around $20 per client, every month.</h2>
+    <p class="lead" style="color:rgba(255,255,255,.8);max-width:720px;margin:0 auto 26px">This kit is $17, once, and it includes a month of SlickFast Pro ($29 on its own). It's this low because it's the first step: I want you to try the method and send your first dashboard today.</p>
+    <a class="btn btn-hi" href="https://salesfunnelbot.com/p/slickfast/live-client-dashboard-in-15-minutes-17/checkout">I'm in ($17)</a>
+  </div>
+</section>
+
+<section>
+  <div class="narrow guarantee">
+    <span class="kicker">30 days</span>
+    <h2>30-day refund, no questions asked</h2>
+    <p class="copy" style="margin-bottom:0">Try Live Client Dashboard in 15 Minutes for 30 days. If it doesn't get your first client dashboard out, email <a href="mailto:alex@slickfast.com">alex@slickfast.com</a> and I'll refund you.</p>
+  </div>
+</section>
+
+<section style="padding-top:16px">
+  <div class="narrow">
+    <h2 class="center">Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>How fast do I get access?<span class="plus">+</span></summary>
+        <p>Right after checkout. The guide, starters and your Pro key arrive by email.</p>
+      </details>
+      <details>
+        <summary>Do I need to know how to make charts or dashboards?<span class="plus">+</span></summary>
+        <p>No. You tell Claude what you want to see; Claude and SlickFast do the design.</p>
+      </details>
+      <details>
+        <summary>Which Claude plan do I need?<span class="plus">+</span></summary>
+        <p>Any plan, including free. Free Claude accounts can add one custom connector, which is all SlickFast needs.</p>
+      </details>
+      <details>
+        <summary>Will this work for my clients?<span class="plus">+</span></summary>
+        <p>If your client tracks numbers every week (ad results, leads, sales, bookings, traffic), yes.</p>
+      </details>
+      <details>
+        <summary>How is this different from Looker Studio or other free tools?<span class="plus">+</span></summary>
+        <p>Those are powerful, but you build every chart by hand and they take days to learn. Here you describe the dashboard and it's built for you, phone version included.</p>
+      </details>
+      <details>
+        <summary>Does it update by itself?<span class="plus">+</span></summary>
+        <p>Not in the $17 kit: you paste in each week's numbers, about 2 minutes. Want it automatic? You'll see the Autopilot option after checkout.</p>
+      </details>
+      <details>
+        <summary>Will I be charged after 30 days?<span class="plus">+</span></summary>
+        <p>No. Nothing is billed unless you choose Pro. Your dashboards keep working, with a small SlickFast mark.</p>
+      </details>
+      <details>
+        <summary>What if it doesn't work for me?<span class="plus">+</span></summary>
+        <p>Email <a href="mailto:alex@slickfast.com">alex@slickfast.com</a> within 30 days and I'll refund you.</p>
+      </details>
+      <details>
+        <summary>I have a question that isn't here.<span class="plus">+</span></summary>
+        <p>Email <a href="mailto:alex@slickfast.com">alex@slickfast.com</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="mid ctabox">
+    <h2>Send your client a live dashboard in 15 minutes</h2>
+    <p>Everything you need to send your first client dashboard today, for $17.</p>
+    <a class="btn" href="https://salesfunnelbot.com/p/slickfast/live-client-dashboard-in-15-minutes-17/checkout">Yes, send me the kit ($17)</a>
+  </div>
+</section>
+
+<footer>
+  <div class="links">
+    <a href="/">SlickFast Home</a>
+    <a href="/email/">Email Charts</a>
+    <a href="/ops/">SlickFast Ops</a>
+    <a href="/news/">News</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+  </div>
+  <div>© 2026 SlickWorks LLC · <a href="mailto:alex@slickfast.com">alex@slickfast.com</a></div>
+</footer>
+
+</body>
+</html>
