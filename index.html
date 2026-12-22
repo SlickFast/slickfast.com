@@ -139,9 +139,20 @@
   @media (max-width:920px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:600px){.gal-grid{grid-template-columns:1fr}}
   .gal-card{background:var(--surface);border:1px solid var(--ink-10);border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(11,16,32,.06);display:flex;flex-direction:column}
-  .gal-card img{width:100%;aspect-ratio:16/10;object-fit:contain;padding:6px;display:block;background:#0b1020}
+  .gal-card a{display:block;background:#0b1020}
+  .gal-card img{width:100%;height:240px;object-fit:contain;padding:8px;display:block;background:#0b1020}
   .gal-card figcaption{padding:12px 14px;font-size:14px;color:var(--ink-75)}
   .gal-card figcaption strong{color:var(--ink);display:block;font-size:14.5px;margin-bottom:2px}
+
+  .dash-showcase{display:grid;grid-template-columns:1.58fr .68fr;gap:22px;align-items:stretch;margin-top:28px}
+  @media (max-width:860px){.dash-showcase{grid-template-columns:1fr}}
+  .dash-frame{background:var(--surface);border:1px solid var(--ink-10);border-radius:20px;overflow:hidden;box-shadow:0 12px 34px rgba(11,16,32,.08);display:flex;flex-direction:column}
+  .dash-frame a{display:flex;align-items:center;justify-content:center;flex:1;background:#0b1020;padding:10px}
+  .dash-frame img{width:100%;height:auto;max-height:460px;object-fit:contain;display:block;border-radius:10px}
+  .dash-frame.phone img{max-height:460px;width:auto;max-width:100%}
+  .dash-frame figcaption{padding:14px 16px;font-size:14px;color:var(--ink-75);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--ink-10)}
+  .dash-frame figcaption strong{color:var(--ink);font-size:15px}
+  .x402-banner{width:100%;height:auto;display:block;border-radius:18px;border:1px solid rgba(11,16,32,.14);box-shadow:0 12px 32px rgba(11,16,32,.12);margin-bottom:28px;background:#0b1020}
 
   .split-card{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
   .split-card.flip{grid-template-columns:.95fr 1.05fr}
@@ -167,10 +178,10 @@
     <a class="logo" href="/" style="text-decoration:none">Slick<span>Fast</span></a>
     <nav class="nav-links">
       <a href="#what-is-it">What it is</a>
+      <a href="#dashboards">Dashboards</a>
       <a href="#gallery">Gallery</a>
       <a href="#sci-core">sci-core</a>
       <a href="#x402">x402</a>
-      <a href="/client-dashboards/">Dashboards</a>
       <a href="/email/">Email</a>
       <a href="/ops/">Ops</a>
       <a href="#pricing">Pricing</a>
@@ -278,7 +289,7 @@
       </div>
 
       <div class="offer-card flip">
-        <img src="/assets/gallery/saas-monthly-business-review.png" alt="Full business review dashboard embedded inside an email" loading="lazy">
+        <img src="/assets/gallery/fitpulse-daily.png" alt="Daily metrics digest dashboard embedded inside an email" loading="lazy">
         <div>
           <span class="kicker">2 · For marketers, newsletters &amp; SaaS digests</span>
           <h3>Live Charts Inside Your Emails</h3>
@@ -313,36 +324,108 @@
   </div>
 </section>
 
-<section id="gallery">
+<section id="dashboards">
+  <div class="wrap">
+    <div class="center narrow">
+      <span class="kicker">Dashboards · Any Aspect Ratio</span>
+      <h2>One JSON spec. Phone vertical to 4K wall TV.</h2>
+      <p class="lead" style="margin-bottom:0">Set any width and height — vertical phone boards for Slack and SMS, square cards, 600 px email digests, or 21-tile 4K wall dashboards. Same engine, zero layout breakage.</p>
+      <div class="chip-row" style="justify-content:center;margin-bottom:0">
+        <span class="chip">9:16 Phone</span>
+        <span class="chip">4:5 Portrait</span>
+        <span class="chip">1:1 Square</span>
+        <span class="chip">Email 600px</span>
+        <span class="chip">16:9 / 4K Wall TV</span>
+        <span class="chip">Any Custom W×H</span>
+      </div>
+    </div>
+    <div class="dash-showcase">
+      <figure class="dash-frame">
+        <a href="/assets/ops/hell-4k.png" target="_blank" rel="noopener">
+          <img src="/assets/ops/hell-4k.png" alt="3840 by 2160 4K 21-tile production operations dashboard rendered by SlickFast" loading="lazy">
+        </a>
+        <figcaption>
+          <div><strong>4K Wall Board (3840 × 2160)</strong> · 21 live tiles from one JSON spec</div>
+          <a href="/assets/ops/hell-4k.png" target="_blank" rel="noopener" style="font-weight:700;color:var(--accent)">Open full 4K ↗</a>
+        </figcaption>
+      </figure>
+      <figure class="dash-frame phone">
+        <a href="/assets/ops/board-phone-sample.png" target="_blank" rel="noopener">
+          <img src="/assets/ops/board-phone-sample.png" alt="Phone aspect ratio vertical production dashboard rendered by SlickFast" loading="lazy">
+        </a>
+        <figcaption>
+          <div><strong>Phone Aspect Ratio</strong> · Tall vertical layout, zero pinching</div>
+          <a href="/assets/ops/board-phone-sample.png" target="_blank" rel="noopener" style="font-weight:700;color:var(--accent)">Full PNG ↗</a>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="center" style="margin-top:26px">
+      <a class="btn" href="/client-dashboards/">Get the $17 Client Dashboard Kit →</a>
+      <a class="btn btn-ghost" style="margin-left:10px" href="/ops/">See Ops &amp; Grafana Wall Boards</a>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="alt">
   <div class="wrap">
     <div class="center narrow">
       <span class="kicker">Gallery</span>
       <h2>Real output, straight from the engine.</h2>
-      <p class="lead" style="margin-bottom:0">Every board below was compiled from a single JSON spec — no CSS tweaking, no browser screenshots, no templates to drag around.</p>
+      <p class="lead" style="margin-bottom:0">Phone-ratio cards, square verifiable figures, wide data tables, and executive boards — compiled directly from JSON with any aspect ratio and palette. Click any image for full resolution.</p>
     </div>
     <div class="gal-grid">
       <figure class="gal-card">
-        <img src="/assets/gallery/saas-monthly-business-review.png" alt="SaaS monthly business review dashboard rendered by SlickFast" loading="lazy">
+        <a href="/assets/gallery/x402-agent-board.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/x402-agent-board.png" alt="Phone-ratio dark multi-tile x402 agent board with heatmap and pricing table" loading="lazy">
+        </a>
+        <figcaption><strong>Phone-Ratio Agent Board ($0.05)</strong>KPI tile, bars, stacked area, day×hour heatmap &amp; table in one call.</figcaption>
+      </figure>
+      <figure class="gal-card">
+        <a href="/assets/gallery/sci-aged-curves.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/sci-aged-curves.png" alt="Stacked scientific curves plot with SHA-256 spec and data hashes (SIMULATED)" loading="lazy">
+        </a>
+        <figcaption><strong>Verifiable Scientific Curves</strong>Stacked <code>sci-core</code> lineplots with SHA-256 spec &amp; data hashes.</figcaption>
+      </figure>
+      <figure class="gal-card">
+        <a href="/assets/gallery/sci-barplot-verifiable.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/sci-barplot-verifiable.png" alt="Square 1:1 scientific barplot with error bars and SHA-256 verification card (SIMULATED)" loading="lazy">
+        </a>
+        <figcaption><strong>1:1 Square Barplot + Error Bars</strong><code>sci-core</code> figure with spec + data hash verification.</figcaption>
+      </figure>
+      <figure class="gal-card">
+        <a href="/assets/gallery/sci-data-to-figure.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/sci-data-to-figure.png" alt="Wide card pairing raw data table with scientific lineplot and AGPL-3.0 hash cards (SIMULATED)" loading="lazy">
+        </a>
+        <figcaption><strong>Raw Data + Figure + Hashes</strong>Table, chart, and SHA-256 provenance rendered together.</figcaption>
+      </figure>
+      <figure class="gal-card">
+        <a href="/assets/gallery/saas-monthly-business-review.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/saas-monthly-business-review.png" alt="SaaS monthly business review dashboard rendered by SlickFast" loading="lazy">
+        </a>
         <figcaption><strong>SaaS Business Review</strong>Executive KPIs, MRR trend, funnel, and channel breakdown.</figcaption>
       </figure>
       <figure class="gal-card">
-        <img src="/assets/gallery/sales-pipeline.png" alt="Sales pipeline dashboard rendered by SlickFast" loading="lazy">
-        <figcaption><strong>Sales Pipeline</strong>Stage conversion, rep performance, and quarterly targets.</figcaption>
-      </figure>
-      <figure class="gal-card">
-        <img src="/assets/gallery/apollo-mission-control.png" alt="Apollo mission control multi-tile dashboard" loading="lazy">
+        <a href="/assets/gallery/apollo-mission-control.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/apollo-mission-control.png" alt="Apollo mission control multi-tile dashboard" loading="lazy">
+        </a>
         <figcaption><strong>Mission Control Layout</strong>Dense multi-tile composition from one JSON spec.</figcaption>
       </figure>
       <figure class="gal-card">
-        <img src="/assets/gallery/cyberpunk-grid-ops-dark.png" alt="Dark mode operations dashboard in Cyberpunk Glow palette" loading="lazy">
+        <a href="/assets/gallery/cyberpunk-grid-ops-dark.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/cyberpunk-grid-ops-dark.png" alt="Dark mode operations dashboard in Cyberpunk Glow palette" loading="lazy">
+        </a>
         <figcaption><strong>Grid Ops (Dark Theme)</strong>Swap one palette field to retheme an entire board.</figcaption>
       </figure>
       <figure class="gal-card">
-        <img src="/assets/gallery/fitpulse-daily.png" alt="FitPulse daily metrics dashboard" loading="lazy">
-        <figcaption><strong>Consumer Digest Board</strong>Clean card layout built for email, phones, and reports.</figcaption>
+        <a href="/assets/gallery/sales-pipeline.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/sales-pipeline.png" alt="Sales pipeline dashboard rendered by SlickFast" loading="lazy">
+        </a>
+        <figcaption><strong>Sales Pipeline</strong>Stage conversion, rep performance, and quarterly targets.</figcaption>
       </figure>
       <figure class="gal-card">
-        <img src="/assets/gallery/board-comparison.png" alt="Comparison chart family board" loading="lazy">
+        <a href="/assets/gallery/board-comparison.png" target="_blank" rel="noopener">
+          <img src="/assets/gallery/board-comparison.png" alt="Comparison chart family board" loading="lazy">
+        </a>
         <figcaption><strong>Comparison Family</strong>Bar, grouped, horizontal, lollipop, and diverging charts.</figcaption>
       </figure>
     </div>
@@ -352,7 +435,7 @@
   </div>
 </section>
 
-<section id="sci-core" class="alt">
+<section id="sci-core">
   <div class="wrap split-card">
     <div>
       <span class="kicker">sci-core · Scientific plots</span>
@@ -374,14 +457,20 @@
       </div>
     </div>
     <figure style="margin:0">
-      <img class="split-img" src="/assets/gallery/sci-core-volcano.svg" alt="Simulated 1,800-gene differential expression volcano plot rendered by SlickFast sci-core" loading="lazy">
-      <figcaption style="font-size:13px;color:var(--ink-70);margin-top:10px;text-align:center">Rendered directly by SlickFast <code>sci-core</code> · SIMULATED dataset (1,800 genes).</figcaption>
+      <a href="/assets/gallery/sci-volcano-20k.png" target="_blank" rel="noopener">
+        <img class="split-img" src="/assets/gallery/sci-volcano-20k.png" alt="Simulated 20,000-gene differential expression volcano plot with SHA-256 spec and data hashes" loading="lazy">
+      </a>
+      <figcaption style="font-size:13px;color:var(--ink-70);margin-top:10px;text-align:center">Rendered directly by SlickFast <code>sci-core</code> · SIMULATED dataset (20,000 genes) with SHA-256 hashes.</figcaption>
     </figure>
   </div>
 </section>
 
-<section id="x402">
-  <div class="wrap split-card flip">
+<section id="x402" class="alt">
+  <div class="wrap">
+    <a href="/assets/gallery/x402-banner.png" target="_blank" rel="noopener">
+      <img class="x402-banner" src="/assets/gallery/x402-banner.png" alt="Charts over HTTP 402 live on Base: POST JSON spec, pay $0.05 USDC, get sharp PNG back" loading="lazy">
+    </a>
+    <div class="split-card flip">
     <div class="x402-table">
       <div style="font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--highlight);margin-bottom:8px">x402.slickfast.com · Base Mainnet USDC (eip155:8453)</div>
       <div class="x402-row">
@@ -421,10 +510,11 @@
         <a class="btn btn-ghost" href="https://x402.slickfast.com/llms.txt">Read llms.txt</a>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap founder-grid">
     <div>
       <span class="kicker">Built by Alex</span>
