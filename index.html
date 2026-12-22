@@ -152,6 +152,9 @@
   .dash-frame.phone img{max-height:460px;width:auto;max-width:100%}
   .dash-frame figcaption{padding:14px 16px;font-size:14px;color:var(--ink-75);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--ink-10)}
   .dash-frame figcaption strong{color:var(--ink);font-size:15px}
+  .live-deck{margin-top:22px}
+  .live-deck img{max-height:none;width:100%}
+  .live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#10b981;margin-right:7px;box-shadow:0 0 0 3px rgba(16,185,129,.22);vertical-align:middle}
   .x402-banner{width:100%;height:auto;display:block;border-radius:18px;border:1px solid rgba(11,16,32,.14);box-shadow:0 12px 32px rgba(11,16,32,.12);margin-bottom:28px;background:#0b1020}
 
   .split-card{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
@@ -361,6 +364,15 @@
         </figcaption>
       </figure>
     </div>
+    <figure class="dash-frame live-deck">
+      <a href="/deck/">
+        <img id="live-hell-deck" src="https://api.slickfast.com/live/95976c4fd679bdfc302b0f1ab26eddc9.svg" alt="The Live Hell Deck — 27-tile live SVG dashboard updating every 3 seconds from real feeds: planes airborne, ISS telemetry, earthquakes, markets, GitHub, and Hacker News" loading="lazy">
+      </a>
+      <figcaption>
+        <div><span class="live-dot"></span><strong>Live Hell Deck</strong> · Single SVG image URL updating every 3 seconds from real feeds (planes, ISS, earthquakes, markets, GitHub, HN)</div>
+        <a href="/deck/" style="font-weight:700;color:var(--accent)">Open Live Deck (/deck) →</a>
+      </figcaption>
+    </figure>
     <div class="center" style="margin-top:26px">
       <a class="btn" href="/client-dashboards/">Get the $17 Client Dashboard Kit →</a>
       <a class="btn btn-ghost" style="margin-left:10px" href="/ops/">See Ops &amp; Grafana Wall Boards</a>
@@ -617,6 +629,7 @@
       <a href="/client-dashboards/">Client Dashboards ($17)</a>
       <a href="/email/">Email Charts</a>
       <a href="/ops/">Grafana Ops</a>
+      <a href="/deck/">Live Deck</a>
       <a href="/news/">News</a>
       <a href="/news/archive/">Archive</a>
       <a href="/developers/">Developers</a>
@@ -660,6 +673,17 @@ async function sfFree(e){
   }
   return false;
 }
+(function(){
+  var img=document.getElementById('live-hell-deck');
+  if(!img)return;
+  var base=img.src.split('?')[0];
+  setInterval(function(){
+    if(document.hidden)return;
+    var pre=new Image();
+    pre.onload=function(){img.src=pre.src;};
+    pre.src=base+'?t='+Date.now();
+  },3000);
+})();
 </script>
 </body>
 </html>
