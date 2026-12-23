@@ -170,6 +170,16 @@
   .x402-row small{display:block;color:rgba(255,255,255,.72);font-size:13.5px;margin-top:2px}
   .x402-price{font-family:var(--font-display);font-size:20px;font-weight:700;color:#fff;white-space:nowrap}
 
+  .pages-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+  @media (max-width:860px){.pages-grid{grid-template-columns:1fr}}
+  .page-card{background:var(--surface);border:1px solid var(--ink-10);border-radius:22px;padding:24px;box-shadow:0 6px 24px rgba(11,16,32,.06);display:flex;flex-direction:column}
+  .page-card .pbadge{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+  .page-card h3{font-size:20px;margin-bottom:8px}
+  .page-card p{font-size:15px;color:var(--ink-70);margin-bottom:18px;flex:1}
+  .page-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .page-links .twin-link{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;font-weight:700;color:var(--ink-70);padding:8px 12px;border-radius:999px;border:1px solid var(--ink-10);background:var(--surface-alt);text-decoration:none}
+  .page-links .twin-link:hover{border-color:var(--accent);color:var(--accent)}
+
   footer{padding:44px 24px 56px;font-size:14.5px;color:var(--ink-70);border-top:1px solid var(--ink-10)}
   .foot{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:14px}
 </style>
@@ -182,6 +192,7 @@
     <nav class="nav-links">
       <a href="#what-is-it">What it is</a>
       <a href="#dashboards">Dashboards</a>
+      <a href="#pages">Pages</a>
       <a href="#gallery">Gallery</a>
       <a href="#sci-core">sci-core</a>
       <a href="#x402">x402</a>
@@ -389,7 +400,53 @@
   </div>
 </section>
 
-<section id="gallery" class="alt">
+<section id="pages" class="alt">
+  <div class="wrap">
+    <div class="center narrow">
+      <span class="kicker">SlickFast Pages · Zero-JS Web Publishing</span>
+      <h2>Full zero-JS web pages — compiled from one JSON spec.</h2>
+      <p class="lead" style="margin-bottom:0">Publish reports, research briefs, and dashboards to a live URL in one MCP, API, or <code>x402</code> call. Self-contained HTML + SVG with zero JavaScript, ~10 ms loads, a canonical SHA-256 <code>specHash</code>, and a machine-readable <code>.json</code> twin on every link.</p>
+      <div class="chip-row" style="justify-content:center;margin-bottom:0">
+        <span class="chip">0 bytes JS</span>
+        <span class="chip">~10 ms edge load</span>
+        <span class="chip">.json data twin</span>
+        <span class="chip">RFC 8785 specHash</span>
+        <span class="chip">MCP · API · x402</span>
+      </div>
+    </div>
+    <div class="pages-grid">
+      <div class="page-card">
+        <div class="pbadge">Live Page · Matrix + Benchmark</div>
+        <h3>The Visual Layer for AI</h3>
+        <p>Full 8-row capability matrix comparing SlickFast against chart APIs, headless Chrome, Python/R, AI artifacts, and BI tools — compiled from JSON.</p>
+        <div class="page-links">
+          <a class="btn" style="padding:9px 16px;font-size:14px" href="https://pages.slickfast.com/s/ff65808d4ea99bbb19b65f8918c65422" target="_blank" rel="noopener">Open Page →</a>
+          <a class="twin-link" href="https://pages.slickfast.com/s/ff65808d4ea99bbb19b65f8918c65422.json" target="_blank" rel="noopener">.json twin</a>
+        </div>
+      </div>
+      <div class="page-card">
+        <div class="pbadge">Live Page · Multi-Chart Report</div>
+        <h3>SlickFast 14k+ Progress Check</h3>
+        <p>Multi-section metrics brief with hero stats, KPI dashboard, monthly/weekly bars, 14-day trend line, and honest receipts — zero JS.</p>
+        <div class="page-links">
+          <a class="btn" style="padding:9px 16px;font-size:14px" href="https://pages.slickfast.com/s/7f4b738d4f3832f07e73b69cc705f188" target="_blank" rel="noopener">Open Page →</a>
+          <a class="twin-link" href="https://pages.slickfast.com/s/7f4b738d4f3832f07e73b69cc705f188.json" target="_blank" rel="noopener">.json twin</a>
+        </div>
+      </div>
+      <div class="page-card">
+        <div class="pbadge">Live Page · sci-core</div>
+        <h3>Scientific Volcano Report</h3>
+        <p>Publication-grade differential expression volcano plot compiled directly into a permanent, verifiable web Page with its underlying data twin.</p>
+        <div class="page-links">
+          <a class="btn" style="padding:9px 16px;font-size:14px" href="https://pages.slickfast.com/s/4f6e1d15c4c803ca593d484fa4b618f1" target="_blank" rel="noopener">Open Page →</a>
+          <a class="twin-link" href="https://pages.slickfast.com/s/4f6e1d15c4c803ca593d484fa4b618f1.json" target="_blank" rel="noopener">.json twin</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
   <div class="wrap">
     <div class="center narrow">
       <span class="kicker">Gallery</span>
@@ -458,7 +515,7 @@
   </div>
 </section>
 
-<section id="sci-core">
+<section id="sci-core" class="alt">
   <div class="wrap split-card">
     <div>
       <span class="kicker">sci-core · Scientific plots</span>
@@ -488,7 +545,7 @@
   </div>
 </section>
 
-<section id="x402" class="alt">
+<section id="x402">
   <div class="wrap">
     <a href="/assets/gallery/x402-banner.png" target="_blank" rel="noopener">
       <img class="x402-banner" src="/assets/gallery/x402-banner.png" alt="Charts over HTTP 402 live on Base: POST JSON spec, pay $0.05 USDC, get sharp PNG back" loading="lazy">
@@ -537,7 +594,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap founder-grid">
     <div>
       <span class="kicker">Built by Alex</span>
