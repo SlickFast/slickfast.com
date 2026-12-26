@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms of Service — SlickFast</title>
 <link rel="canonical" href="https://slickfast.com/terms.html">
-<meta name="description" content="Terms of Service for the SlickFast hosted API, Pages, live charts, and hosted MCP.">
+<meta name="description" content="Terms of Service for the SlickFast hosted API, Pages, live charts, hosted MCP, and x402 pay-per-call gateway.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -46,30 +46,39 @@
 </div>
 <div class="wrap">
 <h1>Terms of Service</h1>
-<div class="meta">Effective October 20, 2026 · SlickWorks LLC ("SlickFast", "we", "us") · Prior: August 27, 2026</div>
+<div class="meta">Effective December 26, 2026 · SlickWorks LLC ("SlickFast", "we", "us") · Prior: October 20, 2026</div>
 
 <h2>1. Acceptance</h2>
-<p>By creating an API key or using the SlickFast hosted API (<code>api.slickfast.com</code>) or
-hosted MCP (<code>mcp.slickfast.com</code>), you agree to these Terms. If you use it for an
-organization, you agree on its behalf.</p>
+<p>By creating an API key, submitting a request or payment, or using the SlickFast hosted API
+(<code>api.slickfast.com</code>), hosted MCP (<code>mcp.slickfast.com</code>), hosted Pages
+(<code>pages.slickfast.com</code>), or pay-per-call gateway (<code>x402.slickfast.com</code>) —
+whether directly or through an automated script or software agent — you agree to these Terms.
+If you use the service for an organization or operate an agent on someone's behalf, you agree
+with authority on their behalf.</p>
 
 <h2>2. The service</h2>
 <p>SlickFast turns a JSON specification into a chart or dashboard image (PNG or SVG), hosts
 live chart URLs that serve data you push, publishes <b>Pages</b> (a pagespec rendered as a
 web document at its own URL, with a JSON twin), and may issue short-lived share URLs for
-display. Hosted MCP exposes the same product over MCP. Local MCP on your machine is separate;
-these Terms apply when you use our hosted services.</p>
+display. Hosted MCP exposes the same product over MCP, and <code>x402.slickfast.com</code>
+exposes pay-per-call access over HTTP 402. Local MCP on your machine is separate; these Terms
+apply when you use our hosted services.</p>
 
 <h2>3. API keys</h2>
 <p>Keep your key secret. You are responsible for all usage and charges under your key. Tell us
 promptly if it is lost or compromised.</p>
 
 <h2>4. Acceptable use</h2>
-<p>Don't use SlickFast to create or host unlawful, infringing, or harmful content; don't attempt
-to overload, probe, or break the service; don't mass-produce deceptive or misleading charts or
-Pages — e.g., fabricated figures presented as real data, or content intended to spread
-misinformation; and don't resell raw API access as your own identical API. Building your own
-products <i>on top of</i> the API is welcome and encouraged.</p>
+<p>Do not use SlickFast to create, publish, or distribute: (a) anything unlawful, including
+child sexual exploitation or abuse material (CSAM), terrorism, or intellectual-property
+infringement; (b) credible threats, calls or incitement to physical violence, targeted
+harassment, or private personal data published without consent (doxxing); or (c) phishing,
+impersonation, financial fraud, or malware. Do not probe, overload, or disrupt the service,
+and do not resell raw API access as your own identical API (building your own products
+<i>on top of</i> SlickFast is welcome and encouraged). We may immediately remove or disable
+any hosted Page, chart, link, wallet, or key — without notice or refund — to comply with law
+or enforce this section. Report violations to
+<a href="mailto:abuse@slickfast.com">abuse@slickfast.com</a>.</p>
 
 <h2>5. Plans &amp; billing</h2>
 <p>Paid plans are metered in renders (a chart, dashboard, or Page draw). Payments are processed
@@ -84,6 +93,18 @@ for 30 days, counted from the day we install the connector on your server (not t
 connector licence ends and its licence key stops working, and you remove the connector from your
 servers. The monthly plan after the included 3 months is month to month: cancel any month; months
 already paid are not refunded.</p>
+
+<h2 id="x402">5b. Pay-per-call (x402)</h2>
+<p>Keyless requests to <code>x402.slickfast.com</code> are settled per call on-chain (such as
+USDC on Base via HTTP 402). Malformed specifications rejected with HTTP <code>400</code> and
+upstream server errors before settlement are not charged; <b>once an on-chain payment settles,
+all x402 transactions are final and non-refundable</b> (and any blockchain or network fees are
+non-recoverable). Unless a shorter TTL is requested, keyless <code>/ephemeral</code> links
+expire after 7 days and <code>/publish</code> Pages expire after 365 days. Keyless outputs
+cannot be edited after creation and carry no self-serve deletion key; we may remove or disable
+any hosted Page or link at any time without refund under Section 4 or to comply with law. By
+submitting an x402 payment, you represent that neither you nor the paying wallet is subject to
+economic sanctions (including U.S. OFAC lists) or using unlawful funds.</p>
 
 <h2>6. Fair use</h2>
 <p>Plans include per-period render limits and per-request rate limits. We may throttle, or
@@ -107,8 +128,9 @@ to render, store, cache, and serve it to provide the service.</p>
 URLs are served at unguessable links. That link is the only protection — <b>anyone who has the
 link can view the content</b>, and for Pages (and many chart URLs) can fetch the
 <code>.json</code> twin. Do not put anything in a hosted URL that you would not share with
-everyone holding the link. Deleting a live chart or Page you own revokes that link. Share URLs
-expire on a short TTL.</div>
+everyone holding the link. Deleting a live chart or Page created under your API key revokes
+that link; keyless <code>x402</code> links expire at their TTL unless removed earlier under
+Section 4. Share URLs expire on a short TTL.</div>
 
 <h2>10. Our intellectual property</h2>
 <p>The SlickFast name, logos, marks, website, and hosted service are ours. These Terms transfer
@@ -136,7 +158,9 @@ Continued use after changes means you accept them.</p>
 conflict-of-laws rules.</p>
 
 <h2>16. Contact</h2>
-<p><a href="mailto:feedback@slickfast.com">feedback@slickfast.com</a></p>
+<p>General &amp; support: <a href="mailto:hello@slickfast.com">hello@slickfast.com</a> ·
+<a href="mailto:feedback@slickfast.com">feedback@slickfast.com</a> · Abuse &amp; legal notices:
+<a href="mailto:abuse@slickfast.com">abuse@slickfast.com</a></p>
 </div>
 </body>
 </html>
