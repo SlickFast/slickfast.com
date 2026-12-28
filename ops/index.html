@@ -6,7 +6,7 @@
 <title>SlickFast Ops — Alert cards with the graph, for self-hosted Grafana</title>
 <meta name="description" content="Ditch Grafana's 16 GiB Chromium image renderer. Get readable alert cards with the rule's own graph in Slack and email, plus live phone and wall-TV boards—running on your own server. $499 guided install (3 months included), then $99/mo.">
 <link rel="canonical" href="https://slickfast.com/ops/">
-<link rel="preload" href="/assets/ops/alert-sample-portrait.png" as="image" fetchpriority="high">
+<link rel="preload" href="/assets/ops/board-phone-sample.png" as="image" fetchpriority="high">
 <meta property="og:title" content="Still fighting Grafana's image renderer? Ditch it. — SlickFast Ops">
 <meta property="og:description" content="Readable alert cards with the rule's own graph in Slack and email, plus live boards for phones and wall TVs. Self-hosted, no Chromium. $499 founding install (3 months included).">
 <meta property="og:url" content="https://slickfast.com/ops/">
@@ -182,8 +182,8 @@
       <p class="note" style="margin-top:14px"><b>$499 founding install includes 3 months</b>, then $99/mo locked for life. 30-day money-back guarantee from install day. A real person answers at <a href="mailto:hello@slickfast.com">hello@slickfast.com</a>.</p>
     </div>
     <div class="shot hero-shot">
-      <img src="/assets/ops/alert-sample-portrait.png" alt="Alert card: FIRING, checkout failures high, now 31.4% against a 20% threshold, with the graph crossing the line" width="1620" height="2025">
-      <div class="cap"><b>What lands in Slack at 3 AM.</b> Drawn by SlickFast Ops. Sample data.</div>
+      <img src="/assets/ops/board-phone-sample.png" alt="Live phone-shaped Grafana production board drawn by SlickFast Ops with KPI sparklines, stacked traffic area, p95 latency threshold spike, and busiest endpoints" width="1662" height="2151">
+      <div class="cap"><b>Production live board on a phone—zero Chromium.</b> Drawn by SlickFast Ops. Sample data.</div>
     </div>
   </div>
 </section>
@@ -204,7 +204,7 @@
     <ul class="nolist">
       <li>❌ No 16 GiB Chromium renderer</li>
       <li>❌ No Grafana logins for your team or TV</li>
-      <li>❌ No data leaving your network</li>
+      <li>❌ No third-party cloud BI or Chromium container</li>
       <li>❌ No new app to learn</li>
     </ul>
   </div>
@@ -246,7 +246,7 @@
 <section id="alerts" class="alt">
   <div class="wrap">
     <span class="kicker">Alerts &amp; Noise Control</span>
-    <h2>Every alert carries the graph of what actually fired</h2>
+    <h2>Alert cards with the rule's graph, right in Slack and email</h2>
     <blockquote class="quote">"every instance's notification gets the exact same screenshot"
       <cite><a href="https://github.com/grafana/grafana/issues/132039">grafana/grafana #132039</a></cite></blockquote>
     <p class="lead">Each SlickFast Ops card graphs the alert rule's own query for the exact firing instance, with the threshold drawn in plus Open board and Silence links. Slack gets a tall phone card; email gets a wide card through your own SMTP server.</p>
@@ -360,8 +360,8 @@
       <cite><a href="https://github.com/grafana/grafana-image-renderer/issues/1009">grafana/grafana-image-renderer #1009</a></cite></blockquote>
     <div class="grid3">
       <div class="card"><b>Read-only Viewer key</b><p>Cannot change dashboards, alert rules, users, or settings. Revoke anytime.</p></div>
-      <div class="card"><b>No phone home</b><p>No telemetry, no remote access, no automatic updates. Runs as a non-root container on one port.</p></div>
-      <div class="card"><b>Your own mail &amp; Slack</b><p>Sends through your own encrypted SMTP server or Slack workspace. Optional public board links only if you turn them on.</p></div>
+      <div class="card"><b>No Chromium in the image</b><p>Grafana's <code>grafana-image-renderer:latest</code> is 605 MB compressed and carries 725 Trivy findings (130 from Chromium, Dec 2026 scan). SlickFast Ops has zero Chromium and runs non-root on one port.</p></div>
+      <div class="card"><b>Your own mail &amp; Slack</b><p>No phone home, no telemetry. Alerts go straight through your own encrypted SMTP server or Slack workspace. Optional share-anywhere board links only if you turn them on.</p></div>
     </div>
 
     <div class="keybox" id="release-key">
